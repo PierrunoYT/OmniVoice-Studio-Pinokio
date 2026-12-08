@@ -100,6 +100,12 @@ module.exports = {
     {
       method: "shell.run",
       params: {
+        message: "npm install -g bun@latest"
+      }
+    },
+    {
+      method: "shell.run",
+      params: {
         path: "app",
         message: "bun install",
       },
